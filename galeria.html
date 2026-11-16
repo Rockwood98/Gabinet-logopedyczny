@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Galeria — Logos, Gabinet Logopedyczny Opatów</title>
+<meta name="description" content="Zdjęcia z pracy gabinetu logopedycznego Logos w Opatowie — zajęcia z dziećmi, ćwiczenia artykulacyjne i percepcyjne." />
+<meta name="theme-color" content="#1f2e4d" />
+<link rel="canonical" href="https://logopedaopatow.pl/galeria.html" />
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Przejdź do treści</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 5"/>
+        <path d="M32 14 L16 50 M32 14 L47 50 Q50 58 42 56" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="42" cy="56" r="3" fill="#B8432A"/>
+      </svg>
+      <span class="brand-text"><strong>Logos</strong><small>gabinet logopedyczny</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Otwórz menu"><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/">Strona główna</a></li>
+      <li><a href="/oferta.html">Oferta</a></li>
+      <li><a href="/poradnik.html">Poradnik</a></li>
+      <li><a href="/galeria.html" aria-current="page">Galeria</a></li>
+      <li><a href="/kontakt.html">Kontakt</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1>Galeria</h1>
+        <p>Kilka prawdziwych zdjęć z codziennej pracy gabinetu.</p>
+        <hr class="section-dotted" />
+      </div>
+
+      <div class="corkboard">
+        <div class="photo-wall">
+          <figure class="pinned">
+            <button type="button" class="photo-open" data-full="/img/cards.webp" data-alt="Chłopiec układający fiszki artykulacyjne podczas zajęć logopedycznych" aria-label="Powiększ zdjęcie: ćwiczenia z fiszkami artykulacyjnymi">
+              <img src="/img/cards.webp" width="1100" height="1232" loading="lazy" alt="Chłopiec układający fiszki artykulacyjne podczas zajęć logopedycznych" />
+            </button>
+            <figcaption>Ćwiczenia z fiszkami artykulacyjnymi</figcaption>
+          </figure>
+          <figure class="pinned">
+            <button type="button" class="photo-open" data-full="/img/matching.webp" data-alt="Chłopiec dobierający pasujące karty podczas ćwiczeń percepcji wzrokowej" aria-label="Powiększ zdjęcie: ćwiczenia percepcji wzrokowej">
+              <img src="/img/matching.webp" width="1100" height="1245" loading="lazy" alt="Chłopiec dobierający pasujące karty podczas ćwiczeń percepcji wzrokowej" />
+            </button>
+            <figcaption>Ćwiczenia percepcji wzrokowej</figcaption>
+          </figure>
+          <figure class="pinned">
+            <button type="button" class="photo-open" data-full="/img/room.webp" data-alt="Kącik do indywidualnej pracy z dzieckiem w gabinecie" aria-label="Powiększ zdjęcie: kącik do pracy indywidualnej">
+              <img src="/img/room.webp" width="559" height="652" loading="lazy" alt="Kącik do indywidualnej pracy z dzieckiem w gabinecie" />
+            </button>
+            <figcaption>Kącik do pracy indywidualnej</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <dialog id="lightbox" class="lightbox" aria-label="Powiększone zdjęcie">
+        <div class="lightbox-inner">
+          <button type="button" class="lightbox-close" aria-label="Zamknij powiększenie">&times;</button>
+          <img src="" alt="" />
+        </div>
+      </dialog>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span class="brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 5"/>
+        <path d="M32 14 L16 50 M32 14 L47 50 Q50 58 42 56" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="42" cy="56" r="3" fill="#B8432A"/>
+      </svg>
+      <span class="brand-text"><strong>Logos</strong><small>gabinet logopedyczny</small></span>
+    </span>
+    <span>© 2026 Gabinet Logopedyczny „Logos” — mgr Zofia Charemska</span>
+  </div>
+</footer>
+<button class="to-top" aria-label="Przewiń do góry">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg>
+</button>
+<script src="/js/main.js"></script>
+</body>
+</html>

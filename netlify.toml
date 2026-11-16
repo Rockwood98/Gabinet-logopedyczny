@@ -1,0 +1,37 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/offert.html"
+  to = "/oferta.html"
+  status = 301
+
+[[redirects]]
+  from = "/guide.html"
+  to = "/poradnik.html"
+  status = 301
+
+[[redirects]]
+  from = "/gallery.html"
+  to = "/galeria.html"
+  status = 301
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/kontakt.html"
+  status = 301
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

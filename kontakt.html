@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kontakt — Logos, Gabinet Logopedyczny Opatów</title>
+<meta name="description" content="Dane kontaktowe i formularz zgłoszeniowy gabinetu logopedycznego Logos w Opatowie. Ul. Sienkiewicza 38, tel. +48 607 385 031." />
+<meta name="theme-color" content="#1f2e4d" />
+<link rel="canonical" href="https://logopedaopatow.pl/kontakt.html" />
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Przejdź do treści</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 5"/>
+        <path d="M32 14 L16 50 M32 14 L47 50 Q50 58 42 56" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="42" cy="56" r="3" fill="#B8432A"/>
+      </svg>
+      <span class="brand-text"><strong>Logos</strong><small>gabinet logopedyczny</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Otwórz menu"><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="/">Strona główna</a></li>
+      <li><a href="/oferta.html">Oferta</a></li>
+      <li><a href="/poradnik.html">Poradnik</a></li>
+      <li><a href="/galeria.html">Galeria</a></li>
+      <li><a href="/kontakt.html" aria-current="page">Kontakt</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1>Kontakt</h1>
+        <hr class="section-dotted" />
+      </div>
+
+      <div class="contact-grid">
+        <div class="info-card">
+          <h2>Dane kontaktowe</h2>
+          <dl class="info-list">
+            <div>
+              <dt>Gabinet</dt>
+              <dd>Gabinet Logopedyczny „Logos”<br />mgr Zofia Charemska</dd>
+            </div>
+            <div>
+              <dt>Adres</dt>
+              <dd>ul. Sienkiewicza 38<br />27-500 Opatów</dd>
+            </div>
+            <div>
+              <dt>Telefon</dt>
+              <dd><a href="tel:+48607385031">+48 607 385 031</a></dd>
+            </div>
+            <div>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:zofia.charemska@onet.poczta.pl">zofia.charemska@onet.poczta.pl</a></dd>
+            </div>
+          </dl>
+
+          <figure class="find-us">
+            <img src="/img/entrance.webp" width="900" height="892" loading="lazy" alt="Wejście do budynku przy ul. Sienkiewicza 38 w Opatowie" />
+            <figcaption>Wejście do budynku — gabinet oznaczony na drzwiach.</figcaption>
+          </figure>
+        </div>
+
+        <div class="form-card">
+          <h2>Formularz kontaktowy</h2>
+          <form name="kontakt" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/dziekujemy.html">
+            <input type="hidden" name="form-name" value="kontakt" />
+            <p class="visually-hidden">
+              <label>Nie wypełniaj tego pola: <input name="bot-field" /></label>
+            </p>
+            <div class="field">
+              <label for="name">Imię i nazwisko</label>
+              <input type="text" name="name" id="name" required />
+            </div>
+            <div class="field">
+              <label for="email">Adres e-mail</label>
+              <input type="email" name="email" id="email" required />
+            </div>
+            <div class="field">
+              <label for="phone">Telefon</label>
+              <input type="tel" name="phone" id="phone" required />
+            </div>
+            <div class="field">
+              <label for="message">Treść wiadomości</label>
+              <textarea name="message" id="message" rows="6"></textarea>
+            </div>
+            <div data-netlify-recaptcha="true" style="margin-bottom: var(--space-2)"></div>
+            <button type="submit" class="btn btn-primary">Wyślij</button>
+            <p class="form-note">Formularz trafia bezpośrednio do gabinetu. Odpowiadamy najszybciej, jak to możliwe.</p>
+          </form>
+        </div>
+      </div>
+
+      <div class="map-wrap" id="mapa">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2521.712123018839!2d21.429400915905596!3d50.799443470037176!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4722a96362998b6f%3A0x683f53a39dba15de!2sHenryka%20Sienkiewicza%2038%2C%2027-500%20Opat%C3%B3w!5e0!3m2!1spl!2spl!4v1641989743189!5m2!1spl!2spl" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa dojazdu do gabinetu Logos"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span class="brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 5"/>
+        <path d="M32 14 L16 50 M32 14 L47 50 Q50 58 42 56" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="42" cy="56" r="3" fill="#B8432A"/>
+      </svg>
+      <span class="brand-text"><strong>Logos</strong><small>gabinet logopedyczny</small></span>
+    </span>
+    <span>© 2026 Gabinet Logopedyczny „Logos” — mgr Zofia Charemska</span>
+  </div>
+</footer>
+<button class="to-top" aria-label="Przewiń do góry">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg>
+</button>
+<script src="/js/main.js"></script>
+</body>
+</html>
