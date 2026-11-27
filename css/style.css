@@ -818,3 +818,163 @@ dialog.lightbox img {
    404
    ========================================================================== */
 .notfound { min-height: 50vh; display: flex; align-items: center; }
+
+/* ==========================================================================
+   MOBILE POLISH
+   ========================================================================== */
+@media (max-width: 760px) {
+  :root {
+    --space-3: 1.125rem;
+    --space-4: 1.5rem;
+    --space-5: 2.5rem;
+    --space-6: 3.75rem;
+  }
+
+  body {
+    background-attachment: scroll;
+    background-image: radial-gradient(circle at 50% 0%, rgba(93, 111, 76, 0.08), transparent 24rem);
+  }
+
+  .container { padding-inline: 1rem; }
+
+  .site-header { backdrop-filter: blur(10px); }
+  .nav { min-height: 4.25rem; }
+  .brand-mark { width: 2.25rem; height: 2.25rem; }
+  .brand-text strong { font-size: 1.35rem; }
+  .nav-toggle {
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    border-radius: 10px;
+    background: var(--paper-raised);
+  }
+  .nav-links {
+    max-height: 0;
+    overflow-y: auto;
+    box-shadow: 0 14px 26px rgba(31, 46, 77, 0.12);
+  }
+  .nav-links.is-open { max-height: min(26rem, calc(100vh - 4.25rem)); }
+  .nav-links a { min-height: 48px; display: flex; align-items: center; }
+
+  .hero { padding-block: 2.25rem var(--space-5); }
+  .hero-grid { gap: var(--space-3); }
+  .hero-card {
+    padding: 1.75rem 1.25rem 1.35rem;
+    border-radius: 16px;
+    box-shadow: 0 14px 36px rgba(31, 46, 77, 0.12);
+  }
+  .hero-corner {
+    left: 1.25rem;
+    max-width: calc(100% - 2.5rem);
+    font-size: 1.05rem;
+    white-space: nowrap;
+  }
+  .hero-eyebrow { font-size: 1.05rem; }
+  .hero h1 {
+    font-size: clamp(2.45rem, 12vw, 3.3rem);
+    overflow-wrap: anywhere;
+  }
+  .hero-lead { font-size: 1.05rem; line-height: 1.6; }
+  .hero-cta { display: grid; grid-template-columns: 1fr; }
+  .hero-cta .btn { width: 100%; justify-content: center; }
+  .hero-figure img { border-radius: 16px; aspect-ratio: 4 / 3; }
+  .hero-figure figcaption { line-height: 1.4; }
+
+  .section { padding-block: var(--space-5); }
+  .section-head { margin-bottom: var(--space-3); }
+  .section-head h1 { font-size: clamp(2.15rem, 10vw, 2.75rem); }
+  .section-head h2 { font-size: clamp(1.9rem, 9vw, 2.4rem); }
+  .section-head p { font-size: 1.05rem; line-height: 1.55; }
+
+  .card-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .flashcard { padding: 1.25rem; }
+  .flashcard:hover { transform: none; }
+
+  .bio { gap: var(--space-3); }
+  .bio-portrait { width: 150px; margin-inline: auto; }
+  .bio > div { min-width: 0; }
+
+  .authentic .container { padding-block: 1.75rem; }
+  .authentic img { width: 104px; }
+
+  .offer-list { gap: 1rem; }
+  .offer-card summary { gap: 0.75rem; padding: 1rem; font-size: 1.15rem; }
+  .offer-card summary .icon { width: 2rem; height: 2rem; }
+  .offer-card summary .plus { width: 1.8rem; height: 1.8rem; }
+  .offer-card-body { padding: 0 1rem 1rem; }
+
+  .guide-index {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.4rem;
+    margin-inline: -1rem;
+    padding-inline: 1rem;
+    scrollbar-width: thin;
+  }
+  .guide-index a { flex: 0 0 auto; border-bottom: 1px solid var(--line); border-radius: 999px; }
+  .guide-article { padding: 1.25rem; margin-bottom: 1rem; }
+  .guide-article h2 { font-size: 1.65rem; overflow-wrap: anywhere; }
+  .guide-figure { float: none; width: min(150px, 55%); margin: 0 auto 1rem; }
+  .symptom-grid { grid-template-columns: 1fr; }
+  .accordion-list summary { min-height: 48px; padding: 0.85rem 1rem; }
+
+  .corkboard { padding: 0; }
+  .photo-wall { grid-template-columns: 1fr; gap: 1rem; }
+  .pinned:hover, .pinned:focus-within { transform: none; }
+  .photo-open { width: 100%; }
+  .photo-open img { aspect-ratio: 4 / 5; }
+  .pinned figcaption { padding: 0.85rem 1rem 1rem; }
+
+  dialog.lightbox {
+    width: calc(100vw - 1rem);
+    max-width: calc(100vw - 1rem);
+    max-height: calc(100dvh - 1rem);
+  }
+  dialog.lightbox img {
+    width: 100%;
+    max-width: 100%;
+    max-height: calc(100dvh - 1rem);
+    object-fit: contain;
+  }
+  .lightbox-close {
+    top: 0.5rem;
+    right: 0.5rem;
+    width: 44px;
+    height: 44px;
+    z-index: 2;
+    box-shadow: 0 3px 12px rgba(31, 46, 77, 0.22);
+  }
+
+  .info-card, .form-card { padding: 1.25rem; }
+  .info-card h2, .form-card h2 { font-size: 1.65rem; margin-bottom: 1.25rem; }
+  .info-list dd { font-size: 1.05rem; overflow-wrap: anywhere; }
+  .field input, .field textarea { min-height: 48px; font-size: 1rem; }
+  .form-card .btn { width: 100%; justify-content: center; min-height: 48px; }
+  .map-wrap { margin-top: var(--space-3); }
+  .map-wrap iframe { height: 300px; }
+
+  .site-footer .container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding-block: 1.5rem;
+  }
+
+  .to-top {
+    right: 0.85rem;
+    bottom: calc(0.85rem + env(safe-area-inset-bottom));
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand-text small { display: none; }
+  .hero h1 { font-size: 2.35rem; }
+  .hero-card { padding-inline: 1rem; }
+  .hero-corner { left: 1rem; max-width: calc(100% - 2rem); }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .btn:hover, .flashcard:hover, .pinned:hover { transform: none; }
+}
