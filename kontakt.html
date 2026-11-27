@@ -80,19 +80,19 @@
             </p>
             <div class="field">
               <label for="name">Imię i nazwisko</label>
-              <input type="text" name="name" id="name" required />
+              <input type="text" name="name" id="name" autocomplete="name" required />
             </div>
             <div class="field">
               <label for="email">Adres e-mail</label>
-              <input type="email" name="email" id="email" required />
+              <input type="email" name="email" id="email" autocomplete="email" inputmode="email" required />
             </div>
             <div class="field">
               <label for="phone">Telefon</label>
-              <input type="tel" name="phone" id="phone" required />
+              <input type="tel" name="phone" id="phone" autocomplete="tel" inputmode="tel" required />
             </div>
             <div class="field">
               <label for="message">Treść wiadomości</label>
-              <textarea name="message" id="message" rows="6"></textarea>
+              <textarea name="message" id="message" rows="6" required></textarea>
             </div>
             <div data-netlify-recaptcha="true" style="margin-bottom: var(--space-2)"></div>
             <button type="submit" class="btn btn-primary">Wyślij</button>

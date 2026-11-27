@@ -10,23 +10,30 @@
     toggle.addEventListener("click", function () {
       var open = links.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Zamknij menu" : "Otwórz menu");
     });
     links.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
         links.classList.remove("is-open");
         toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Otwórz menu");
       });
     });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && links.classList.contains("is-open")) {
+        links.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Otwórz menu");
+        toggle.focus();
+      }
+    });
+    document.addEventListener("click", function (event) {
+      if (!links.classList.contains("is-open") || event.target.closest(".nav")) return;
+      links.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Otwórz menu");
+    });
   }
-
-  /* ---------- image protection ----------
-     Deters casual right-click-save / drag-save / long-press-save.
-     No front-end technique stops a determined visitor (devtools, screenshots),
-     this only removes the one-click ways to grab a photo. */
-  document.querySelectorAll("img").forEach(function (img) {
-    img.addEventListener("contextmenu", function (e) { e.preventDefault(); });
-    img.addEventListener("dragstart", function (e) { e.preventDefault(); });
-  });
 
   /* ---------- animated <details> open/close ---------- */
   document.querySelectorAll("details").forEach(function (details) {
@@ -117,6 +124,6 @@
     lightbox.addEventListener("click", function (e) {
       if (e.target === lightbox) lightbox.close();
     });
-    lightbox.addEventListener("close", function () { lightboxImg.src = ""; });
+    lightbox.addEventListener("close", function () { lightboxImg.removeAttribute("src"); });
   }
 })();
