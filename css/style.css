@@ -280,13 +280,18 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 700; line-height: 1.
 }
 .hero-card {
   position: relative;
-  background: var(--paper-raised);
+  background: rgba(255, 255, 255, 0.52);
+  backdrop-filter: blur(12px) saturate(1.15);
+  -webkit-backdrop-filter: blur(12px) saturate(1.15);
   border: 1px solid var(--line);
   border-radius: 20px;
   padding: var(--space-4) var(--space-4) var(--space-4);
   box-shadow: 0 22px 60px rgba(31, 46, 77, 0.16);
   transform: none;
   animation: settle 0.55s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .hero-card { background: rgba(255, 255, 255, 0.92); }
 }
 @keyframes settle {
   from { transform: translateY(12px); opacity: 0; }
